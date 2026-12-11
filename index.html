@@ -16,6 +16,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;background:rad
 h1{font-weight:400;font-size:clamp(1.3rem,6vw,2.1rem);margin:0 0 .2rem;z-index:2;padding:0 .8rem}
 .sub{opacity:.75;margin:0;font-size:1rem;z-index:2}
 #bq{width:min(380px,96vw);z-index:2}
+@supports (height:100dvh){html,body{height:100dvh}.msg{height:100dvh}#bq{width:min(380px,96vw,calc((100dvh - 120px)*.98))}}
 #bq svg{width:100%;height:auto;display:block;overflow:visible}
 .stm{fill:none;stroke:#3f8f4f;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease-out forwards}
 .bl{transform-origin:0 0;transform:scale(0);animation:bloom .9s cubic-bezier(.2,1.4,.4,1) forwards}
@@ -30,9 +31,9 @@ h1{font-weight:400;font-size:clamp(1.3rem,6vw,2.1rem);margin:0 0 .2rem;z-index:2
 @keyframes sway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1.2deg)}}
 button{margin-top:1rem;font:inherit;font-size:1.05rem;padding:.7rem 1.6rem;border:0;border-radius:999px;background:#e8a400;color:#fff;cursor:pointer;z-index:6;box-shadow:0 4px 14px #e8a40066}
 button:active{transform:scale(.96)}
-.msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:1.2rem;background:radial-gradient(ellipse at center,#0e204099,#050c1ecc);backdrop-filter:blur(5px);z-index:20}
+.msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:1.2rem;background:radial-gradient(ellipse at center,#0e204099,#050c1ecc);z-index:20}
 .msg.on{display:flex}
-.cw{display:flex;width:100%;max-width:440px;max-height:84%;filter:drop-shadow(0 18px 28px #000b);animation:rise2 .9s cubic-bezier(.2,.9,.3,1)}
+.cw{display:flex;width:100%;max-width:440px;max-height:84%;animation:rise2 .9s cubic-bezier(.2,.9,.3,1)}
 .card{position:relative;display:flex;width:100%;min-height:0;box-sizing:border-box;color:#3f2a18;clip-path:polygon(0% 0.63%,3% 0.39%,6% 0.03%,9% 0.25%,12% 0.41%,15% 0.31%,18% 0.01%,21% 0.05%,24% 0.59%,27% 0.45%,30% 0.22%,33% 0.06%,36% 0.27%,39% 0.65%,42% 0.54%,45% 0.42%,48% 0.07%,51% 0.07%,54% 0.14%,57% 0.36%,60% 0.64%,63% 0.62%,66% 0.5%,69% 0.04%,72% 0.1%,75% 0.02%,78% 0.26%,81% 0.21%,84% 0.55%,87% 0.22%,90% 0.57%,93% 0.37%,96% 0.37%,99% 0.29%,99.63% 4%,99.73% 9%,99.91% 14%,99.72% 19%,99.9% 24%,99.73% 29%,99.76% 34%,99.51% 39%,99.56% 44%,99.95% 49%,99.8% 54%,99.73% 59%,99.94% 64%,99.53% 69%,99.88% 74%,99.96% 79%,99.74% 84%,99.57% 89%,99.64% 94%,99.75% 99%,100% 99.8%,97% 99.64%,94% 99.62%,91% 99.88%,88% 99.84%,85% 99.66%,82% 99.44%,79% 99.97%,76% 99.34%,73% 99.96%,70% 99.95%,67% 99.4%,64% 99.73%,61% 99.91%,58% 99.35%,55% 99.91%,52% 99.76%,49% 99.73%,46% 99.68%,43% 99.95%,40% 99.77%,37% 99.53%,34% 99.99%,31% 99.99%,28% 99.99%,25% 99.61%,22% 99.55%,19% 99.63%,16% 99.55%,13% 99.66%,10% 99.72%,7% 99.3%,4% 99.45%,1% 99.75%,0.44% 95%,0.33% 90%,0.05% 85%,0.05% 80%,0.38% 75%,0.24% 70%,0.31% 65%,0.44% 60%,0.01% 55%,0.41% 50%,0.42% 45%,0.36% 40%,0.33% 35%,0.11% 30%,0.09% 25%,0.21% 20%,0.09% 15%,0.22% 10%,0.13% 5%);background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .26 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),radial-gradient(circle 5px at 22% 30%,#8a5a2548,transparent),radial-gradient(circle 3px at 70% 18%,#8a5a2548,transparent),radial-gradient(circle 4px at 84% 52%,#8a5a2548,transparent),radial-gradient(circle 3px at 38% 74%,#8a5a2548,transparent),radial-gradient(circle 5px at 14% 88%,#8a5a2548,transparent),radial-gradient(circle 3px at 60% 92%,#8a5a2548,transparent),radial-gradient(circle 4px at 90% 80%,#8a5a2548,transparent),radial-gradient(circle 3px at 48% 46%,#8a5a2548,transparent),linear-gradient(transparent 33.1%,#5a3c1a30 33.4%,#fff5 33.7%,transparent 34%),linear-gradient(transparent 66.1%,#5a3c1a30 66.4%,#fff5 66.7%,transparent 67%),radial-gradient(ellipse at 6% 5%,#9a6a2a77,transparent 40%),radial-gradient(ellipse at 96% 97%,#8a5a1f77,transparent 42%),radial-gradient(ellipse at 94% 6%,#a67a3a44,transparent 30%),radial-gradient(ellipse at 50% 42%,#f4e2b6,#e8cf94 60%,#cfa965 100%);box-shadow:inset 0 0 40px #8a5a1f77,inset 0 0 100px #6b441a55}
 .sheet{flex:1;overflow:auto;box-sizing:border-box;padding:28px 24px 28px 58px;background:linear-gradient(90deg,transparent 43px,#b8504a88 43px,#b8504a88 44.5px,transparent 44.5px) local,repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#6e8ca566 27px,#6e8ca566 28px) local;text-align:left}
 .seal{width:46px;height:46px;margin:0 auto .5rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8404f,#a3121f 70%);color:#ffd98a;display:flex;align-items:center;justify-content:center;font-size:1.3rem;box-shadow:0 3px 8px #0005,inset 0 -3px 5px #0004;animation:beat 1.8s ease-in-out infinite}
@@ -65,11 +66,21 @@ body:before{animation:twk 4s ease-in-out infinite alternate}
 @keyframes rise{to{transform:translateY(-110vh);opacity:0}}
 .bg{position:fixed;top:-40px;width:0;height:0;pointer-events:none;z-index:3;animation:fall linear forwards}
 .bg>span{position:absolute;left:0;top:0;width:0;height:0;animation:drift ease-in-out infinite alternate}
-.bg svg{position:absolute;left:-20px;top:-20px;overflow:visible;filter:drop-shadow(0 0 3px #ff7a9a88);animation:flip ease-in-out infinite alternate}
+.bg svg{position:absolute;left:-20px;top:-20px;overflow:visible;animation:flip ease-in-out infinite alternate}
 @keyframes fall{0%{transform:translateY(0) rotate(0);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translateY(112vh) rotate(var(--rt));opacity:0}}
 @keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
 @keyframes flip{from{transform:perspective(140px) rotateX(0) rotateZ(-18deg)}to{transform:perspective(140px) rotateX(68deg) rotateZ(22deg)}}
 #mu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;margin:0;padding:.4rem .75rem;font-size:1.1rem;background:#ffffff2e;box-shadow:none;display:none;z-index:30}
+@media (max-width:480px){
+.msg{padding:.7rem}
+.cw{max-height:92%}
+.sheet{padding:28px 14px 28px 40px;background:linear-gradient(90deg,transparent 29px,#b8504a88 29px,#b8504a88 30.5px,transparent 30.5px) local,repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#6e8ca566 27px,#6e8ca566 28px) local}
+.card .to{font-size:27px}
+.card p{font-size:16px}
+.sig{font-size:21px}
+#mu{top:calc(env(safe-area-inset-top,0px) + 8px);right:8px}
+}
+@media (max-height:520px){.sub{display:none}}
 </style>
 </head>
 <body>
@@ -159,7 +170,7 @@ fl.forEach(function(f,i){
 ['S','T','R'].forEach(function(t){
   fl.forEach(function(f,i){ if(f[0]!=t)return;
     var art=t=='S'?sun:t=='R'?rose:tul;
-    s+='<g transform="translate('+f[1]+' '+f[2]+') rotate('+f[3]+') scale('+f[4]+')"><g class="bl" style="animation-delay:'+(1.1+i*.16).toFixed(2)+'s"><g filter="url(#sh)">'+art+'</g></g></g>';});
+    s+='<g transform="translate('+f[1]+' '+f[2]+') rotate('+f[3]+') scale('+f[4]+')"><g class="bl" style="animation-delay:'+(1.1+i*.16).toFixed(2)+'s"><g'+(innerWidth<600?'':' filter="url(#sh)"')+'>'+art+'</g></g></g>';});
 });
 lv.forEach(function(l,i){s+='<g transform="translate('+l[0]+' '+l[1]+') rotate('+l[2]+') scale('+l[3]+')"><g class="lf" style="animation-delay:'+(1.6+i*.1)+'s">'+leaf+'</g></g>';});
 s+='</g>';
@@ -192,8 +203,8 @@ function drop(){
   document.body.appendChild(e);
   setTimeout(function(){e.remove()},dur*1000+200);
 }
-var petalTimer=setInterval(drop,420);
-for(var q=0;q<8;q++)setTimeout(drop,q*160);
+var petalTimer=setInterval(drop,innerWidth<600?700:420);
+for(var q=0;q<(innerWidth<600?4:8);q++)setTimeout(drop,q*160);
 // ---- hearts (after Open) ----
 var heartTimer=null;
 function heart(){var e=document.createElement('div');e.className='heart';e.textContent='\ud83d\udc9b';e.style.left=Math.random()*95+'%';e.style.fontSize=(16+Math.random()*22)+'px';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(function(){e.remove()},7200);}
@@ -201,7 +212,7 @@ document.getElementById('b').onclick=function(){
   document.getElementById('m').classList.add('on');
   clearInterval(petalTimer);
   document.querySelectorAll('.bg').forEach(function(p){p.remove()});
-  if(!heartTimer){for(var i=0;i<14;i++)setTimeout(heart,i*120);heartTimer=setInterval(heart,320);}
+  if(!heartTimer){for(var i=0;i<14;i++)setTimeout(heart,i*120);heartTimer=setInterval(heart,innerWidth<600?520:320);}
 };
 document.getElementById('x').onclick=function(){document.getElementById('m').classList.remove('on')};
 // ---- background music (needs music.mp3 next to index.html) ----
@@ -214,7 +225,7 @@ function startMusic(){
 document.addEventListener('pointerdown',startMusic);
 mu.onclick=function(){if(bgm.paused){bgm.play();mu.textContent='\ud83d\udd0a'}else{bgm.pause();mu.textContent='\ud83d\udd07'}};
 // ---- soft golden bokeh ----
-for(var bi=0;bi<16;bi++){var d=document.createElement('div');d.className='bk';var z=30+Math.random()*70;
+for(var bi=0;bi<(innerWidth<600?6:14);bi++){var d=document.createElement('div');d.className='bk';var z=30+Math.random()*70;
   d.style.width=d.style.height=z+'px';d.style.left=(Math.random()*100)+'%';d.style.top=(40+Math.random()*60)+'%';
   d.style.animationDuration=(10+Math.random()*10)+'s';d.style.animationDelay=(-Math.random()*12)+'s';document.body.appendChild(d);}
 </script>
