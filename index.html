@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Happy Monthsary 🌻</title>
+<meta name="claude:search" content="A romantic digital flower bouquet page drawn in SVG with sunflowers, yellow tulips and red roses wrapped in yellow paper with a bow. Red and yellow bougainvillea petals rain down continuously. Tapping a button opens a sweet Tagalog love message with floating yellow hearts. Looks like a pastel e-card or virtual bouquet.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--card:#fffaf0f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 50% 38%,#2f6a86 0%,#1b3d62 45%,#0e2040 100%) fixed;font-family:Georgia,'Times New Roman',serif;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;text-align:center}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(1.5px 1.5px at 12% 18%,#fffc 50%,transparent),radial-gradient(1px 1px at 28% 8%,#fff9 50%,transparent),radial-gradient(1.5px 1.5px at 44% 22%,#fffc 50%,transparent),radial-gradient(1px 1px at 63% 10%,#fff9 50%,transparent),radial-gradient(1.5px 1.5px at 80% 20%,#fffc 50%,transparent),radial-gradient(1px 1px at 92% 7%,#fff9 50%,transparent),radial-gradient(1px 1px at 8% 60%,#fff8 50%,transparent),radial-gradient(1.5px 1.5px at 94% 55%,#fffb 50%,transparent),radial-gradient(1px 1px at 20% 85%,#fff8 50%,transparent),radial-gradient(1px 1px at 86% 88%,#fff8 50%,transparent)}
+h1{font-weight:400;font-size:clamp(1.3rem,6vw,2.1rem);margin:0 0 .2rem;z-index:2;padding:0 .8rem}
+.sub{opacity:.75;margin:0;font-size:1rem;z-index:2}
+#bq{width:min(380px,96vw);z-index:2}
+#bq svg{width:100%;height:auto;display:block;overflow:visible}
+.stm{fill:none;stroke:#3f8f4f;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease-out forwards}
+.bl{transform-origin:0 0;transform:scale(0);animation:bloom .9s cubic-bezier(.2,1.4,.4,1) forwards}
+.lf{transform-origin:0 0;transform:scale(0);animation:bloom .7s ease-out forwards}
+.sw{transform-origin:170px 262px;animation:sway 5s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes bloom{to{transform:scale(1)}}
+@keyframes sway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1.2deg)}}
+button{margin-top:1rem;font:inherit;font-size:1.05rem;padding:.7rem 1.6rem;border:0;border-radius:999px;background:#e8a400;color:#fff;cursor:pointer;z-index:6;box-shadow:0 4px 14px #e8a40066}
+button:active{transform:scale(.96)}
+.msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:1.2rem;background:#0000004d;z-index:20}
+.msg.on{display:flex}
+.card{background:var(--card);backdrop-filter:blur(6px);border-radius:20px;padding:1.6rem 1.4rem;color:#4a2c2a;max-width:420px;max-height:80%;overflow:auto;box-shadow:0 10px 40px #0004;animation:pop .5s ease-out}
+.card p{line-height:1.6;margin:.7rem 0;font-size:1.05rem}
+.card .to{font-size:1.3rem}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.heart{position:fixed;bottom:-30px;animation:rise linear forwards;pointer-events:none;z-index:25}
+@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+.bg{position:fixed;top:-40px;width:0;height:0;pointer-events:none;z-index:3;animation:fall linear forwards}
+.bg>span{position:absolute;left:0;top:0;width:0;height:0;animation:drift ease-in-out infinite alternate}
+.bg svg{position:absolute;left:-20px;top:-20px;overflow:visible;filter:drop-shadow(0 0 3px #ff7a9a88);animation:flip ease-in-out infinite alternate}
+@keyframes fall{0%{transform:translateY(0) rotate(0);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translateY(112vh) rotate(var(--rt));opacity:0}}
+@keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+@keyframes flip{from{transform:perspective(140px) rotateX(0) rotateZ(-18deg)}to{transform:perspective(140px) rotateX(68deg) rotateZ(22deg)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="bgr" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b3123a"/><stop offset=".6" stop-color="#e8264f"/><stop offset="1" stop-color="#ff7a93"/></linearGradient><linearGradient id="bgp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c01048"/><stop offset="1" stop-color="#f2578a"/></linearGradient><linearGradient id="bgy" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb300"/><stop offset=".6" stop-color="#ffd84a"/><stop offset="1" stop-color="#fff2a8"/></linearGradient></defs></svg>
+<div id="bq"></div>
+<button id="b">Open 💌</button>
+
+<div class="msg" id="m"><div class="card">
+<p class="to">Happy Monthsary, my love! ❤️</p>
+<p>I’m so grateful to have you in my life. Thank you for staying with me, for understanding me, and for making even the simplest days feel special. I know we’re not perfect, and we may have misunderstandings sometimes, but I hope we never get tired of choosing each other.</p>
+<p>I may not always find the right words to express how much you mean to me, but I want you to know that I’m always thankful for you. I hope we continue to grow together, make more memories, and overcome every challenge side by side.</p>
+<p>I love you so much, and I’m looking forward to more months and years with you.</p>
+<p><button id="x" style="margin-top:.6rem">Close</button></p>
+</div></div>
+
+<script>
+// ---- flower artwork (SVG) ----
+var sun='';
+for(var k=0;k<16;k++)sun+='<ellipse cx="0" cy="-33" rx="7" ry="17" transform="rotate('+(k*22.5)+')" fill="#ffc400" stroke="#d99400" stroke-width=".6"/>';
+for(k=0;k<16;k++)sun+='<ellipse cx="0" cy="-28" rx="6.5" ry="14" transform="rotate('+(k*22.5+11.25)+')" fill="#ffdf3a" stroke="#e0a800" stroke-width=".5"/>';
+sun+='<circle r="19" fill="url(#sc)" stroke="#3b2412" stroke-width="1.5"/>';
+for(var n=1;n<70;n++){var rr=2.1*Math.sqrt(n),a=n*2.39996;sun+='<circle cx="'+(rr*Math.cos(a)).toFixed(1)+'" cy="'+(rr*Math.sin(a)).toFixed(1)+'" r=".9" fill="#d1a257" opacity=".55"/>';}
+
+var P='M0,0 C-15,-3 -26,-18 -18,-29 C-9,-36 9,-36 18,-29 C26,-18 15,-3 0,0Z';
+function pet(rot,sc,fill){return '<g transform="rotate('+rot+') scale('+sc+')"><path d="'+P+'" fill="'+fill+'" stroke="#6e0a1e" stroke-width=".7"/><path d="M-13,-27 C-6,-33 6,-33 13,-27" fill="none" stroke="#ff8a9a" stroke-width="1.3" opacity=".6"/></g>';}
+var rose='';
+for(k=0;k<5;k++)rose+=pet(k*72,1,'url(#rg)');
+for(k=0;k<5;k++)rose+=pet(36+k*72,.74,'url(#rg2)');
+for(k=0;k<4;k++)rose+=pet(k*90+10,.46,'#a50f2b');
+rose+='<path d="M-3,1 a4,4 0 1,1 5,3 a8,8 0 0,1 -9,-7" fill="none" stroke="#5e0618" stroke-width="1.4" stroke-linecap="round"/>';
+
+var tul='<path d="M-4,0 C-26,-4 -26,-34 -19,-52 C-11,-42 -4,-36 0,-31Z" fill="#e0a000" stroke="#b88000" stroke-width=".7"/>'+
+ '<path d="M4,0 C26,-4 26,-34 19,-52 C11,-42 4,-36 0,-31Z" fill="#e8a800" stroke="#b88000" stroke-width=".7"/>'+
+ '<path d="M-17,-4 C-24,-30 -8,-50 0,-58 C8,-50 24,-30 17,-4 C8,4 -8,4 -17,-4Z" fill="url(#tg)" stroke="#d09800" stroke-width=".8"/>'+
+ '<path d="M-4,-8 C-7,-26 -5,-42 0,-52" fill="none" stroke="#fff7b8" stroke-width="2" stroke-linecap="round" opacity=".7"/>';
+
+var leaf='<path d="M0,0 C10,-9 28,-8 42,0 C28,9 10,9 0,0Z" fill="#3f9a52" stroke="#2c7a3c" stroke-width=".8"/><path d="M2,0 L38,0" stroke="#2c7a3c" stroke-width=".8"/>';
+
+// [type, x, y, rotation, scale]
+var fl=[['S',170,70,0,1.05],['S',92,112,-8,.9],['S',248,112,8,.9],
+ ['T',128,132,-14,1],['T',212,132,14,1],
+ ['R',170,128,0,1.1],['T',140,196,-24,1],['T',200,196,24,1],
+ ['R',104,168,-10,1],['R',236,168,10,1],['R',170,178,0,.95]];
+var lv=[[116,214,200,1],[224,214,-20,1],[100,196,185,.9],[240,196,-5,.9],[150,222,235,.8],[190,222,-55,.8]];
+
+var s='<svg viewBox="0 0 340 335" xmlns="http://www.w3.org/2000/svg"><defs>'+
+'<radialGradient id="sc"><stop offset="0" stop-color="#3b2412"/><stop offset=".75" stop-color="#5a3a1a"/><stop offset="1" stop-color="#7a5220"/></radialGradient>'+
+'<radialGradient id="rg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="36"><stop offset="0" stop-color="#8a0a22"/><stop offset=".55" stop-color="#c8102e"/><stop offset="1" stop-color="#ee4560"/></radialGradient>'+
+'<radialGradient id="rg2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="36"><stop offset="0" stop-color="#6a0618"/><stop offset="1" stop-color="#b30f2b"/></radialGradient>'+
+'<linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff29a"/><stop offset="1" stop-color="#ffc400"/></linearGradient>'+
+'<linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#f2b705"/></linearGradient>'+
+'</defs>';
+// back paper
+s+='<path d="M62,206 Q170,160 278,206 L214,324 L126,324Z" fill="#ffe885" stroke="#e8b800" stroke-width="1.2"/>';
+s+='<g class="sw">';
+fl.forEach(function(f,i){var d=(i*.18).toFixed(2);var cy=f[0]=='T'?f[2]:f[2]+(f[0]=='S'?20:8);
+ s+='<path class="stm" pathLength="1" style="animation-delay:'+d+'s" d="M170,262 Q'+((170+f[1])/2)+','+((262+f[2])/2+14)+' '+f[1]+','+f[2]+'"/>';});
+lv.forEach(function(l,i){s+='<g transform="translate('+l[0]+' '+l[1]+') rotate('+l[2]+') scale('+l[3]+')"><g class="lf" style="animation-delay:'+(1+i*.1)+'s">'+leaf+'</g></g>';});
+fl.forEach(function(f,i){var art=f[0]=='S'?sun:f[0]=='R'?rose:tul;
+ s+='<g transform="translate('+f[1]+' '+f[2]+') rotate('+f[3]+') scale('+f[4]+')"><g class="bl" style="animation-delay:'+(1.1+i*.18).toFixed(2)+'s">'+art+'</g></g>';});
+s+='</g>';
+// front wrap + bow
+s+='<path d="M86,214 Q170,240 254,214 L208,328 L132,328Z" fill="url(#wg)" stroke="#d9a000" stroke-width="1"/>'+
+'<path d="M118,224 L146,326 M222,224 L194,326 M170,236 L170,326" stroke="#d99f00" stroke-width=".8" opacity=".45" fill="none"/>'+
+'<path d="M86,214 Q170,240 254,214" fill="none" stroke="#fff3a8" stroke-width="3"/>'+
+'<path d="M170,268 L156,306 M170,268 L184,306" stroke="#e08a00" stroke-width="6" stroke-linecap="round"/>'+
+'<ellipse cx="148" cy="262" rx="22" ry="12" transform="rotate(-22 148 262)" fill="#e08a00" stroke="#b86a00"/>'+
+'<ellipse cx="192" cy="262" rx="22" ry="12" transform="rotate(22 192 262)" fill="#e08a00" stroke="#b86a00"/>'+
+'<circle cx="170" cy="266" r="8" fill="#c97700" stroke="#b86a00"/></svg>';
+document.getElementById('bq').innerHTML=s;
+
+// ---- bougainvillea rain ----
+var ids=['bgr','bgy','bgr','bgp','bgy'];
+function bract(r,id){return '<g transform="rotate('+r+')"><path d="M0,1 C-9,-3 -10,-13 -3.5,-15.5 C-1.5,-16.5 0,-14.5 0,-13.5 C0,-14.5 1.5,-16.5 3.5,-15.5 C10,-13 9,-3 0,1Z" fill="url(#'+id+')" stroke="#ffffff59" stroke-width=".4"/><path d="M0,0 L0,-11 M0,-6 L-3,-10 M0,-6 L3,-10" stroke="#ffffff66" stroke-width=".4" fill="none"/></g>';}
+function drop(){
+  var e=document.createElement('div');e.className='bg';
+  var id=ids[Math.floor(Math.random()*ids.length)],dur=7+Math.random()*5,sz=22+Math.random()*26;
+  e.style.left=(Math.random()*100)+'%';
+  e.style.animationDuration=dur+'s';
+  e.style.setProperty('--rt',(Math.random()*360-180)+'deg');
+  if(sz<30)e.style.filter='blur(.8px)';
+  e.innerHTML='<span style="animation-duration:'+(2+Math.random()*2)+'s"><svg width="'+sz+'" height="'+sz+'" viewBox="-13 -13 26 26" style="left:'+(-sz/2)+'px;top:'+(-sz/2)+'px;animation-duration:'+(1.8+Math.random()*1.8)+'s">'+bract(-42,id)+bract(42,id)+bract(0,id)+'<circle r="2.3" fill="#fffbe0"/><circle r="1" fill="#ffd54a"/></svg></span>';
+  document.body.appendChild(e);
+  setTimeout(function(){e.remove()},dur*1000+200);
+}
+var petalTimer=setInterval(drop,420);
+for(var q=0;q<8;q++)setTimeout(drop,q*160);
+// ---- hearts (after Open) ----
+var heartTimer=null;
+function heart(){var e=document.createElement('div');e.className='heart';e.textContent='\ud83d\udc9b';e.style.left=Math.random()*95+'%';e.style.fontSize=(16+Math.random()*22)+'px';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(function(){e.remove()},7200);}
+document.getElementById('b').onclick=function(){
+  document.getElementById('m').classList.add('on');
+  clearInterval(petalTimer);
+  document.querySelectorAll('.bg').forEach(function(p){p.remove()});
+  if(!heartTimer){for(var i=0;i<14;i++)setTimeout(heart,i*120);heartTimer=setInterval(heart,320);}
+};
+document.getElementById('x').onclick=function(){document.getElementById('m').classList.remove('on')};
+</script>
+</body>
+</html>
